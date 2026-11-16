@@ -1,4 +1,27 @@
-# Catatan Validasi Versi 0.1.0
+# Catatan Validasi
+
+## Versi 0.2.0 — 30 Oktober 2026
+
+| Pemeriksaan yang dijalankan | Hasil | Batas |
+| --- | --- | --- |
+| `quick_validate.py` dari skill-creator | Lulus | Metadata dan struktur dasar |
+| `validate_package.py` | Lulus | Tautan lokal, keterjangkauan referensi, portabilitas, metadata, lisensi |
+| `update_indexes.py --check` | Lulus | Indeks modul/perintah sesuai sumber yang dipelihara |
+| Pengujian unit | 20 dijalankan: 19 lulus, 1 dilewati | Pembuatan symlink ditolak oleh hak akses Windows; pengujian symlink tidak dinyatakan lulus |
+| Adapter perintah | Kedua adapter menyalin seluruh skill identik dan menghasilkan semua 89 perintah pada direktori uji | Pengujian berkas, bukan pemanggilan UI/inferensi Claude Code atau OpenCode |
+| Keselamatan pemasang | Uji benturan berkas/direktori/parent, traversal, katalog tidak valid, dry-run, pemasangan ulang, dan perlindungan berkas lain lulus | Bukan jaminan absolut terhadap perubahan sistem berkas serentak atau lingkungan bermasalah |
+| Instalasi lokal melalui Skills CLI 1.7.4, Node.js 24.22.1 | Satu skill ditemukan dan dipasang untuk Codex secara terisolasi; 144 berkas cocok menurut SHA-256 | Tidak ada pemasangan global; bukan evaluasi kualitas model Codex |
+| Telaah fungsi bagian | Seluruh 34 modul memiliki definisi bagi pembaca dan pengembangan isi | Telaah editorial, bukan pengujian empiris semua keluaran agen |
+| Asal bahan | 29 gambar dan 5 berkas teks awal/tambahan disimpan lokal; 9 berkas tambahan beserta hash dicatat | Sumber mentah diabaikan Git; hak pihak ketiga tidak dialihkan |
+| Profil institusi | Lima profil versi dan satu arsip draf ditelaah; UB dilewati | Status sumber terbatas dan kemutakhiran dicatat per profil |
+
+Paket memuat **141 berkas referensi Markdown, termasuk indeks/pengarah**, serta SKILL.md, profil institusi umum, dan LICENSE. Jumlah berkas bukan ukuran mutu; agen diarahkan membaca modul yang relevan saja.
+
+Perbaikan nyata dari pengujian: pemasang kini menolak parent tujuan yang berupa berkas sebelum menulis perintah apa pun. Catatan sumber membedakan metadata, isi yang dibaca, kecocokan salinan, dan keberlakuan versi.
+
+**Belum dibuktikan:** mutu respons seluruh model/agen, pemanggilan native semua perintah pada UI agen, kesesuaian semua kasus gaya sitasi, serta keterindeksan di skills.sh. Skenario pada [tests/scenarios.md](../tests/scenarios.md) adalah bahan evaluasi perilaku dan tidak dilaporkan sebagai pengujian otomatis yang sudah lulus. PDF/DOCX pengguna kelak tetap memerlukan pembaca, data, dan pemeriksaan sesuai tugas.
+
+## Riwayat: versi 0.1.0
 
 Tanggal: 30 Oktober 2026 (Asia/Jakarta).
 

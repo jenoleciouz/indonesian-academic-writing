@@ -11,8 +11,10 @@ Instruksi dan referensi menggunakan bahasa Indonesia agar pemilik proyek dapat m
 Jalankan dari direktori repositori dengan Python 3.10 atau lebih baru:
 
 ```bash
+python scripts/update_indexes.py --check
 python scripts/validate_package.py
 python -m unittest discover -s tests -p "test_*.py"
+python scripts/build_release.py
 ```
 
 Validator memeriksa format metadata sederhana yang digunakan paket, kesesuaian nama, tautan lokal, keterjangkauan referensi, lisensi, dan portabilitas direktori skill. Validator bukan parser YAML lengkap, tidak memeriksa semua fragmen judul Markdown, dan tidak memvalidasi kebenaran sumber web. Skenario perilaku di [tests/scenarios.md](../tests/scenarios.md) perlu dijalankan pada agen tujuan bila ingin menilai mutu respons.
@@ -48,7 +50,15 @@ Menurut [FAQ skills.sh](https://skills.sh/docs/faq), repositori GitHub menjadi s
 
 ## Batas kompatibilitas
 
-Paket tidak mengunci nama alat penelusuran, API model, aplikasi dokumen, atau sistem operasi. Agen yang mendukung Agent Skills dapat membaca instruksi dan referensi; kemampuan melaksanakan penelusuran, mengolah berkas, atau mengekspor dokumen tetap bergantung pada lingkungan agen. Paket tidak membuat slash command khusus OpenCode secara otomatis.
+Paket tidak mengunci nama alat penelusuran, API model, aplikasi dokumen, atau sistem operasi. Agen yang mendukung Agent Skills dapat membaca instruksi dan referensi; kemampuan melaksanakan penelusuran, mengolah berkas, atau mengekspor dokumen tetap bergantung pada lingkungan agen. Adapter slash command proyek untuk Claude Code dan OpenCode dipasang terpisah melalui [pemasang perintah](COMMANDS.md); instalasi skill saja tidak otomatis memasang seluruh pintasan.
+
+## Membuat versi yang tampil di GitHub Releases
+
+Perbarui `metadata.version` pada SKILL.md dan catat perubahan dalam CHANGELOG.md. Jalankan pemeriksaan, tinjau perubahan serta berkas yang akan dipublikasikan, lalu buat commit versi tersebut. Tag versi harus menunjuk commit yang sudah diperiksa; jangan menimpa tag rilis lama untuk pembaruan isi.
+
+`scripts/build_release.py` membuat dua ZIP dan `SHA256SUMS.txt` dalam `dist/v<versi>/`: paket skill mandiri serta toolkit repositori yang menyertakan pemasang perintah. Pengemasan memakai daftar direktori yang diizinkan; sumber mentah, cache, hasil ekstraksi, dan direktori uji tidak ikut.
+
+Setelah tag didorong ke GitHub, buat GitHub Release dari tag itu dan lampirkan arsip serta checksum. Tag saja tidak selalu menghasilkan entri pada halaman Releases. Periksa bahwa rilis bukan draf, versi dan commit sesuai, serta aset dapat ditemukan. Opsi Latest pada GitHub menentukan versi yang ditonjolkan. Status Release tidak membuktikan skill telah terindeks di skills.sh.
 
 ## Rujukan teknis
 

@@ -9,3 +9,8 @@ Thumbs.db
 .env
 .env.*
 !.env.example
+
+# Bahan pengguna dan hasil ekstraksi hanya untuk telaah lokal.
+/source-materials/
+/tmp/pdfs/
+# references/ di dalam paket adalah pedoman hasil olahan dan HARUS ikut Git.
