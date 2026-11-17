@@ -52,9 +52,16 @@ jelas, catat masalah dan jangan membuat kepastian palsu.
 
 ## Memelihara bahan pengguna
 
-Berkas sumber asli, hasil OCR/ekstraksi, dan inventaris lokal ditempatkan di
-`source-materials/` yang diabaikan Git. Jangan memasukkan PDF, transkrip, atau
-gambar pihak ketiga ke paket tanpa keputusan penggunaan yang sesuai.
+Berkas sumber asli serta hasil OCR/ekstraksi ditempatkan di `source-materials/`.
+Perpustakaan buku dan artikel pengembangan berada di
+`referensi-indonesian-writing-style-skill/`. Keduanya diabaikan Git. Jangan
+memasukkan PDF, transkrip, atau gambar pihak ketiga ke paket tanpa keputusan
+penggunaan yang sesuai; akses gratis tidak otomatis berarti boleh didistribusikan.
+
+Catat metadata, URL kanonik, status akses, lisensi, tanggal verifikasi, dan
+checksum menurut [panduan perpustakaan referensi](REFERENCE-LIBRARY.md). Aturan
+hasil sintesis yang dapat dipublikasikan ditempatkan di `references/sources/`
+dalam skill dengan batas generalisasi yang jelas.
 
 **Referensi hasil olahan dalam direktori skill harus tetap dilacak Git.** Mengabaikan
 seluruh folder bernama `references` akan menghilangkan isi yang dibutuhkan agen.

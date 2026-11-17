@@ -4,19 +4,56 @@
 
 # Indonesian Academic Writing
 
-Skill untuk **menulis dan menyunting isi akademik dalam bahasa Indonesia**: kalimat yang tepat, paragraf yang utuh, argumentasi berbukti, serta hubungan antarbagian yang jelas. Dapat dipakai hanya untuk parafrasa satu paragraf maupun pendampingan makalah, laporan, proposal, skripsi, tesis, disertasi, dan artikel dari bahan awal sampai revisi akhir.
+Skill untuk **menulis dan menyunting isi akademik dalam bahasa Indonesia**: kalimat yang tepat, paragraf yang utuh, argumentasi berbukti, serta hubungan antarbagian yang jelas. Dapat dipakai untuk tugas sempit, seperti parafrasa satu paragraf, maupun pendampingan makalah, laporan, proposal, skripsi, tesis, disertasi, dan artikel dari draf awal hingga revisi akhir.
 
-Versi **0.2.0**. [GitHub Releases](https://github.com/azkadani214/indonesian-academic-writing/releases) · [Riwayat versi](CHANGELOG.md) · [Indeks panduan](skills/indonesian-academic-writing/references/INDEX.md)
+Versi **0.3.0**. [GitHub Releases](https://github.com/dharmazkaar/indonesian-academic-writing/releases) · [Riwayat versi](CHANGELOG.md) · [Indeks panduan](skills/indonesian-academic-writing/references/INDEX.md)
 
 Instruksi tetap berbahasa Indonesia agar mudah ditelaah. Struktur umum dan profil kampus mendukung penulisan isi; **templat serta ketentuan tugas pengguna menentukan format akhirnya**.
 
-## Pasang skill
+## Instalasi 1 menit
+
+Pilih cara yang didukung aplikasi Anda. Salin **seluruh folder skill**, bukan hanya `SKILL.md`.
+
+| Platform | Dukungan | Lokasi/prosedur ringkas |
+| --- | --- | --- |
+| Codex app/CLI/IDE | Native | `.agents/skills/indonesian-academic-writing/` |
+| ChatGPT desktop | Native | Buka **Skills** di sidebar setelah memasang skill standalone |
+| Claude Code | Native | `.claude/skills/indonesian-academic-writing/` |
+| Claude.ai/web/desktop | Native bila menu tersedia | Unggah ZIP melalui **Customize → Skills** |
+| Gemini CLI, OpenCode, Cursor, GitHub Copilot | Native | Mendukung `.agents/skills/`; lihat panduan platform |
+| Devin Local (penerus Windsurf Cascade) | Native | Mendukung `.agents/skills/` atau `.devin/skills/` |
+| Cline | Native | `.cline/skills/indonesian-academic-writing/` |
+| ChatGPT web/mobile | Plugin atau fallback | Native bila skill dibundel sebagai plugin; Project untuk fallback |
+| Gemini web/mobile, DeepSeek web/app/API, dan chat lain | Fallback | Gunakan instruksi web ringkas dan unggah hanya referensi yang diperlukan |
+
+Jika aplikasi membaca Agent Skills, pasang folder skill secara native. Jika tidak, gunakan [instruksi siap-tempel](WEB_CHAT_INSTRUCTIONS.md) dan unggah hanya referensi yang diperlukan; fitur otomatis dan penyimpanan konteks mengikuti aplikasi yang dipakai.
+
+[Panduan instalasi lengkap](docs/INSTALLATION.md) mencakup pemasangan untuk proyek atau akun pribadi, verifikasi, pembaruan, dan penghapusan. [Panduan web chat](docs/WEB-CHAT.md) menjelaskan cara memakai fallback. Dukungan diperiksa pada 20 November 2026 dan dapat berubah.
+
+Untuk memperoleh repositori lengkap beserta tutorial, pengujian, dan pemasang perintah:
 
 ```bash
-npx skills add azkadani214/indonesian-academic-writing --skill indonesian-academic-writing
+git clone https://github.com/dharmazkaar/indonesian-academic-writing.git
+cd indonesian-academic-writing
 ```
 
-Pilih agen melalui menu, atau tambahkan `-a codex`, misalnya. CLI [skills](https://github.com/vercel-labs/skills) memasang paket berformat [Agent Skills](https://agentskills.io/specification). Versi Node.js mengikuti persyaratan CLI. Kemampuan membuka dokumen, menelusuri sumber, menghitung, dan mengekspor berkas mengikuti alat agen yang digunakan.
+Alternatif praktis melalui **Skills CLI pihak ketiga**:
+
+```bash
+npx skills add dharmazkaar/indonesian-academic-writing --skill indonesian-academic-writing
+```
+
+Pilih agen pada menu pemasang atau gunakan opsi seperti `-a codex`. `npx skills` adalah pemasang pihak ketiga; tinjau perubahan sebelum menyetujuinya. Kemampuan membaca dokumen, menelusuri sumber, menghitung, dan mengekspor hasil tetap bergantung pada agen.
+
+Uji setelah instalasi:
+
+> Gunakan skill Indonesian Academic Writing. Tinjau kalimat ini tanpa mengubah angka atau tingkat kepastiannya: “Survei ini membuktikan aplikasi menyebabkan motivasi naik.”
+
+Respons yang tepat harus membatasi klaim kausal berdasarkan desain, bukan sekadar memperhalus kalimat. Tinjau [keamanan instalasi](docs/SECURITY.md) sebelum memasang skill pihak lain atau menangani data privat.
+
+## Cara bantuan bekerja
+
+Skill memilih tiga mode: **langsung** untuk penyuntingan/draf dari bahan yang cukup, **pendampingan** sebagai bawaan tugas kuliah yang masih menilai proses berpikir, dan **audit** untuk diagnosis terstruktur. Permintaan eksplisit seperti “sunting paragraf ini” tetap menghasilkan revisi langsung.
 
 ## Pilih pekerjaan yang diperlukan
 
@@ -32,6 +69,8 @@ Pilih agen melalui menu, atau tambahkan `-a codex`, misalnya. CLI [skills](https
 | Buku dan dokumen sendiri | Pembacaan PDF, DOCX, pindai, atau format lain melalui pembaca yang tersedia; catat lokator dan keterbatasan |
 | Data dan visual | Tabel, grafik, diagram, foto, persamaan, sumber, serta konsistensi angka |
 | Sitasi dan pedoman | Verifikasi metadata/isi, pemformatan, penyesuaian lokal, serta profil institusi berdasarkan versi |
+| Metodologi | Delapan jalur: eksperimen, observasional/survei, kualitatif, mixed methods, systematic/scoping review, dokumen/konseptual, action research/case study, dan engineering/design-development |
+| Jejak bukti | Kontrak masukan, buku besar klaim, batas inferensi, serta jejak keputusan dan revisi |
 
 [Pilihan fitur](skills/indonesian-academic-writing/references/writing/task-options.md) menjelaskan parameter tindakan, unit, fungsi, pola, ragam, kedalaman, panjang, dan keluaran. Parameter ditulis dalam bahasa biasa; tidak perlu mengisi semuanya.
 
@@ -47,7 +86,7 @@ Pilih agen melalui menu, atau tambahkan `-a codex`, misalnya. CLI [skills](https
 
 Tersedia **89 perintah** dalam [katalog](skills/indonesian-academic-writing/references/commands.md), termasuk `/buat-paragraf`, `/sunting-kalimat`, `/sunting-paragraf`, `/cek-kohesi`, `/cek-koherensi`, `/parafrase-akademik`, `/susun-argumentasi`, `/sintesis-sumber`, `/buat-pembahasan`, `/buat-simpulan`, dan `/baca-sumber`.
 
-Instalasi skill melalui `npx skills add` **tidak otomatis memasang seluruh pintasan**. Adapter native tersedia untuk Claude Code dan OpenCode. Unduh/klon repositori atau paket **toolkit** dari Releases, lalu jalankan dari akar toolkit:
+Instalasi skill melalui `npx skills add` **tidak otomatis memasang seluruh pintasan**. Adapter perintah opsional tersedia untuk Claude Code dan OpenCode. Unduh/klon repositori atau paket **toolkit** dari [GitHub Releases](https://github.com/dharmazkaar/indonesian-academic-writing/releases), lalu jalankan dari akar toolkit:
 
 ```bash
 python scripts/install_commands.py --agent claude-code --target "../proyek-tulisan" --dry-run
@@ -56,7 +95,7 @@ python scripts/install_commands.py --agent claude-code --target "../proyek-tulis
 
 Ganti agen menjadi `opencode` jika diperlukan. Target harus direktori proyek yang sudah ada. Pemasang menyalin perintah dan skill secara lokal, tidak memakai jaringan, dan menolak benturan berkas berbeda secara bawaan. [Petunjuk pemasangan dan pembaruan](docs/COMMANDS.md).
 
-Pada agen tanpa adapter native, gunakan nama skill dan instruksi dalam bahasa biasa. Tidak ada klaim semua agen mendukung slash command yang sama.
+Pada agen tanpa adapter perintah, gunakan nama skill dan instruksi dalam bahasa biasa. Tidak ada klaim semua agen mendukung slash command yang sama.
 
 ## Pedoman perguruan tinggi
 
@@ -72,33 +111,12 @@ Contoh: `/pilih-pedoman its-2022`, lalu “sunting pembahasan ini saja”. Keten
 - Tabel/gambar/referensi ditambahkan sesuai fungsi bukti, bukan untuk memenuhi kuota semu.
 - `et al.` tidak otomatis menjadi `dkk.`; gaya, edisi, dan modifikasi institusi menentukan bentuknya.
 - Data, kutipan, DOI, hasil uji, dan dokumentasi penelitian tidak boleh direka. Tidak menjanjikan kelolosan detektor AI.
+- Checklist pelaporan dipilih menurut desain dan domain; kepatuhan checklist tidak otomatis membuktikan mutu penelitian.
+- Buku serta artikel berhak cipta tetap berada di perpustakaan lokal yang diabaikan Git; repositori hanya memuat sintesis, metadata, dan tautan legal.
 
-## Struktur yang dapat dipelihara
+## Pemeliharaan dan sumber
 
-```text
-skills/indonesian-academic-writing/
-  SKILL.md                     # Pengarah ringkas berdasarkan tugas
-  references/
-    writing/                   # Inti penulisan dan penyuntingan
-    language/                  # Tata bahasa dan ragam Indonesia
-    sections/                  # Modul per bagian, satu fungsi per berkas
-    chapters/                  # Pengarah saat diminta satu bab
-    workflows/                 # Cakupan, sumber, bukti, visual
-    research/                  # Pemeriksaan penalaran penelitian
-    citations/                 # Sumber, sitasi, gaya
-    technical/                 # Data, tabel, grafik, gambar, rumus
-    institutions/              # Profil kampus berdasarkan versi
-    documents/                 # Jenis dokumen dan adaptasi templat
-    integrity/ quality/ prompts/ sources/
-  assets/institution-profile.md
-commands/catalog.json          # Sumber tunggal perintah
-scripts/                       # Indeks, validasi, pemasang, paket rilis
-source-materials/              # Bahan mentah lokal; diabaikan Git
-```
-
-Bahan pengguna mencakup panduan gaya, 29 tangkapan layar, pedoman kampus, serta dua panduan kebahasaan/paragraf tambahan. Materi disusun ulang dan dikoreksi secara kritis. Lihat [peta gambar](skills/indonesian-academic-writing/references/sources/materials-map.md), [asal penguatan penulisan](skills/indonesian-academic-writing/references/sources/writing-materials.md), dan [pedoman tambahan](skills/indonesian-academic-writing/references/sources/additional-guides.md).
-
-Berkas asli, ekstraksi, dan cache tidak ikut publikasi. Folder `references/` di dalam skill berisi panduan hasil olahan yang harus ikut instalasi. [Panduan pemeliharaan](docs/MAINTAINING.md).
+Struktur skill, proses validasi, dan aturan perpustakaan lokal dijelaskan dalam [panduan pemeliharaan](docs/MAINTAINING.md), [fondasi ilmiah](skills/indonesian-academic-writing/references/sources/scholarly-foundations.md), [peta bahan](skills/indonesian-academic-writing/references/sources/materials-map.md), dan [panduan perpustakaan](docs/REFERENCE-LIBRARY.md). Berkas sumber asli, hasil ekstraksi, dan cache tidak dibundel dalam rilis.
 
 ## Pemeriksaan dan rilis
 

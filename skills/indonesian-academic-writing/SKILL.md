@@ -1,15 +1,21 @@
 ---
 name: indonesian-academic-writing
-description: Menulis, menyunting, memparafrasakan, dan menelaah isi akademik berbahasa Indonesia dari kalimat, paragraf, argumentasi, hingga naskah utuh. Gunakan untuk pola paragraf, kohesi, koherensi, sintesis sumber, fungsi tiap bagian penelitian, makalah, laporan, proposal, skripsi, tesis, disertasi, artikel, serta sitasi dan templat kampus.
+description: Menulis, menyunting, mendampingi, dan menelaah karya akademik berbahasa Indonesia dari kalimat hingga naskah utuh. Gunakan untuk paragraf dan argumentasi, sintesis serta verifikasi sumber, pemilihan metode penelitian, fungsi bagian makalah/laporan/proposal/skripsi/tesis/disertasi/artikel, integritas akademik, sitasi, data dan visual, serta adaptasi templat kampus.
 license: MIT
 metadata:
-  version: "0.2.0"
+  version: "0.3.0"
   language: "id"
 ---
 
 # Penulisan Akademik Indonesia
 
 Bantu penulis mengembangkan **isi dan penalaran** yang jelas dalam bahasa akademik Indonesia. Utamakan mutu kalimat, paragraf, argumentasi, penyuntingan, dan parafrasa. Struktur dan profil kampus menjadi pendukung agar isi ditempatkan serta diformat sesuai tujuan. Pertahankan pemikiran penulis, fakta, data, dan atribusi sumber ketika menyunting.
+
+## Tentukan cara membantu dan kesiapan bahan
+
+Pilih [mode langsung, pendampingan, atau audit](references/workflows/assistance-modes.md). Untuk tugas kuliah yang masih menilai proses berpikir penulis, gunakan pendampingan sebagai bawaan. Jika pengguna secara eksplisit meminta penyuntingan atau hasil langsung dari bahan yang cukup, berikan hasil tersebut tanpa menahannya sebagai latihan.
+
+Periksa [kontrak masukan dan kesiapan](references/workflows/input-readiness.md) sesuai ukuran tugas. Bedakan penelitian yang masih direncanakan, sedang berlangsung, dan selesai. Kerjakan bagian yang aman; tanyakan hanya kekurangan yang mengubah keputusan substantif. Untuk pekerjaan bertahap, catat [jejak keputusan dan revisi](references/quality/revision-trail.md).
 
 ## Pilih fitur penulisan terlebih dahulu
 
@@ -70,8 +76,11 @@ Mulai dari [aturan cakupan](references/workflows/scoped-writing.md). Untuk satu 
 | Mencari, memformat, atau memeriksa sumber | [Sitasi dan integritas](references/citations/references-integrity.md) |
 | Memeriksa angka, rumus, dan ilustrasi | [Penyajian teknis](references/technical/data-presentation.md) |
 | Menelaah keseluruhan naskah | [Pemeriksaan mutu](references/quality/review.md) |
+| Memilih pendekatan dan standar metode | [Router pendekatan metode](references/research/method-approaches.md); [registri standar](references/research/reporting-standards-registry.md) |
+| Memetakan dukungan setiap klaim | [Buku besar klaim dan bukti](references/workflows/evidence-claims.md) |
+| Memeriksa integritas akademik Indonesia | [Integritas akademik](references/integrity/academic-integrity-indonesia.md); [penggunaan AI](references/integrity/ai-use.md) |
 | Memerlukan contoh penyuntingan atau prompt | [Contoh penyuntingan](references/quality/editing-examples.md); [contoh permintaan](references/prompts/workflows.md) |
-| Memeriksa asal materi skill | [Peta bahan sumber](references/sources/materials-map.md) |
+| Memeriksa asal materi skill | [Peta bahan sumber](references/sources/materials-map.md); [fondasi ilmiah](references/sources/scholarly-foundations.md) |
 
 Jangan memuat semua referensi sekaligus. Baca modul tambahan hanya ketika tugas memerlukannya.
 
@@ -89,6 +98,7 @@ Jangan memuat semua referensi sekaligus. Baca modul tambahan hanya ketika tugas 
 3. Gunakan bahasa Indonesia yang baik tanpa sengaja menambahkan kesalahan, pengulangan, atau ketidakteraturan agar dianggap tulisan manusia. Jangan menjanjikan lolos detektor AI atau pemeriksaan plagiarisme.
 4. Jangan memaksakan pendekatan kuantitatif, eksperimen, hipotesis, hierarki teori, atau penelitian lapangan pada semua penelitian. Artikel konseptual, studi dokumen, kualitatif, dan proyek perancangan memerlukan penilaian sesuai tujuan masing-masing.
 5. Hormati kebijakan penggunaan AI dan kerahasiaan bahan. Sarankan pengungkapan bantuan AI sesuai ketentuan; jangan mengklaim bahwa pengguna telah melakukannya. Jangan mengunggah data penelitian ke layanan lain hanya untuk menyuntingnya.
+6. Bedakan panduan **desain/pelaksanaan**, **pelaporan**, dan **penilaian mutu/bukti**. Kepatuhan pada checklist pelaporan tidak membuktikan desain telah dilaksanakan dengan benar atau hasilnya bermutu.
 
 ## Sampaikan hasil secara terukur
 

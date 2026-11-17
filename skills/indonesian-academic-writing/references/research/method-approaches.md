@@ -1,11 +1,42 @@
-# Penyesuaian per pendekatan
+# Router Pendekatan dan Desain
 
-**Kuantitatif:** jelaskan variabel dan operasionalisasinya, pemilihan sampel, instrumen, pengolahan, asumsi analisis, serta ukuran hasil. Teknik statistik harus sesuai skala data dan desain. Bila ada data hilang, pencilan, atau banyak pengujian, jelaskan penanganannya. Jangan menghapus data agar hasil menjadi signifikan.
+Pilih jalur dari jenis jawaban dan logika bukti, bukan dari judul, perangkat
+lunak, atau satu teknik pengumpulan. Wawancara tidak otomatis berarti satu desain
+kualitatif tertentu; kuesioner tidak otomatis berarti survei representatif.
 
-**Kualitatif:** jelaskan pemilihan partisipan atau kasus, posisi/peran peneliti jika relevan, cara perekaman dan transkripsi, proses pengodean atau analisis yang dipakai, pembentukan tema/penafsiran, serta penanganan data yang berbeda dari pola utama. Jangan memaksakan angka sampel atau “saturasi tercapai” tanpa dasar proses yang dilaporkan.
+## Pertanyaan pemilah
 
-**Campuran:** jelaskan alasan menggunakan kedua jenis data, hubungan urutan pengumpulan, titik penggabungan, dan cara menafsirkan hasil yang selaras atau berbeda. Menggunakan kuesioner dan wawancara tidak otomatis menghasilkan desain campuran yang lengkap.
+1. Apakah penelitian menghasilkan data baru, menyintesis penelitian, menafsirkan
+   dokumen/konsep, atau menciptakan dan mengevaluasi artefak?
+2. Apakah sasaran utamanya sebab-akibat, deskripsi/hubungan, pemahaman makna,
+   integrasi jenis bukti, pemetaan/sintesis, perubahan partisipatif, atau evaluasi desain?
+3. Apa statusnya: gagasan, proposal, pelaksanaan, laporan akhir, atau audit?
+4. Bidang dan ketentuan tujuan apa yang menentukan pedoman?
 
-**Kajian dokumen, teks, atau konsep:** jelaskan pemilihan korpus, edisi dan batas teks, konteks sumber, prosedur penafsiran/perbandingan, serta dasar penarikan argumen. Penelitian kepustakaan tetap membutuhkan prosedur yang jelas. Tidak wajib menambah studi lapangan hanya karena judul menyebut konteks.
+Jika jawaban belum cukup, sajikan kandidat jalur dan informasi pembeda. Jangan
+menetapkan desain hanya agar bab tampak lengkap.
 
-**Perancangan/pengembangan:** uraikan kebutuhan, kriteria keberhasilan, alternatif, alasan keputusan rancangan, tahap pengembangan, skenario uji, dan evaluasi. Jangan menyebut produk tervalidasi bila baru dibuat atau didemonstrasikan.
+## Pilih jalur
+
+| Kebutuhan jawaban | Modul |
+| --- | --- |
+| Dampak manipulasi/intervensi dan pembanding | [Eksperimen kuantitatif](methods/quantitative-experiments.md) |
+| Deskripsi, hubungan, prediksi, kohort, potong lintang, atau survei | [Observasional dan survei](methods/observational-survey.md) |
+| Makna, pengalaman, praktik, proses, atau konteks | [Kualitatif](methods/qualitative.md) |
+| Integrasi kuantitatif dan kualitatif | [Mixed methods](methods/mixed-methods.md) |
+| Sintesis atau pemetaan bukti dengan prosedur eksplisit | [Systematic/scoping review](methods/systematic-scoping-review.md) |
+| Dokumen sebagai data atau kontribusi teori/konsep | [Dokumen dan konseptual](methods/document-conceptual.md) |
+| Kasus berbatas atau perubahan melalui siklus partisipatif | [Action research/case study](methods/action-research-case-study.md) |
+| Artefak, sistem, prototipe, atau solusi yang dirancang dan diuji | [Rekayasa/perancangan/pengembangan](methods/engineering-design-development.md) |
+
+Desain hibrida dapat memakai lebih dari satu jalur, tetapi jelaskan hubungan dan
+urutan antarkomponen. Jangan memberi label mixed methods hanya karena tersedia
+angka dan narasi tanpa integrasi.
+
+## Setelah memilih
+
+- Isi [kontrak masukan umum](method-components.md) dan kontrak khusus jalur.
+- Bedakan keputusan **DESAIN/PELAKSANAAN**, kebutuhan **PELAPORAN**, dan
+  **PENILAIAN MUTU/BUKTI**.
+- Pilih pedoman melalui [registri standar](reporting-standards-registry.md).
+- Untuk laporan akhir, cocokkan klaim metode dengan bukti pelaksanaan dan hasil.

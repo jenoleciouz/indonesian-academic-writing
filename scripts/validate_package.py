@@ -60,8 +60,25 @@ def validate(root: Path) -> list[str]:
             errors.append(f"Nama skill tidak valid/tidak sesuai direktori: {name}")
         if len(values.get("description", "")) > 1024:
             errors.append(f"Deskripsi melebihi 1024 karakter: {name}")
+        versions = re.findall(r'^  version:\s*["\']?([^"\'\n]+)["\']?\s*$', header, re.M)
+        if versions:
+            version = versions[0].strip()
+            if len(versions) != 1 or not re.fullmatch(r"\d+\.\d+\.\d+", version):
+                errors.append(f"Versi metadata tidak valid: {entry.relative_to(root)}")
+            else:
+                readme = (root / "README.md").read_text(encoding="utf-8")
+                changelog = root / "CHANGELOG.md"
+                if f"Versi **{version}**" not in readme:
+                    errors.append(f"Versi README tidak cocok dengan SKILL.md: {version}")
+                if not changelog.is_file() or not re.search(
+                        rf"(?m)^## {re.escape(version)}(?:\s|—|-)",
+                        changelog.read_text(encoding="utf-8")):
+                    errors.append(f"Versi CHANGELOG tidak cocok dengan SKILL.md: {version}")
         if not (skill_root / "LICENSE").is_file():
             errors.append(f"Lisensi tidak ikut paket: {name}")
+        for file in skill_root.rglob("*"):
+            if file.is_file() and file.suffix.lower() != ".md" and file.name != "LICENSE":
+                errors.append(f"Berkas nonteks tidak diizinkan dalam paket skill: {file.relative_to(root)}")
         graph: dict[Path, set[Path]] = {}
         for file in skill_root.rglob("*.md"):
             text = file.read_text(encoding="utf-8")

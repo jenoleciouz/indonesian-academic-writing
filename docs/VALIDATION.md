@@ -1,5 +1,26 @@
 # Catatan Validasi
 
+## Versi 0.3.0 — 17 November 2026
+
+| Pemeriksaan yang dijalankan | Hasil | Batas |
+| --- | --- | --- |
+| `quick_validate.py` dari skill-creator | Lulus (`Skill is valid!`) | Memeriksa metadata/struktur dasar; PyYAML dipasang hanya pada cache validasi lokal yang diabaikan Git |
+| `validate_package.py` | Lulus | Metadata, kesesuaian versi README–CHANGELOG–SKILL, lisensi, berkas nonteks, tautan lokal, keterjangkauan modul, dan portabilitas; bukan verifikasi URL/fakta |
+| `update_indexes.py --check` | Lulus | Indeks modul dan perintah sesuai sumber setelah regenerasi |
+| Pengujian unit | 22 dijalankan: 21 lulus, 1 dilewati | Pembuatan symlink ditolak oleh hak Windows; pengujian symlink tidak dinyatakan lulus |
+| Build deterministik | Dua ZIP v0.3.0 dan `SHA256SUMS.txt` berhasil dibuat | Pemeriksaan artefak menunjukkan instruksi web ikut toolkit dan tidak ada PDF/perpustakaan lokal dalam arsip |
+| Delapan jalur metodologi | 8/8 memiliki kontrak masukan, alur, batas klaim, transparansi, pedoman, dan pemisahan fungsi standar | Telaah struktur serta isi; standar bidang/versi tujuan tetap perlu diverifikasi pada kasus nyata |
+| Forward-test metodologi | 16/16 skenario sintetis (37–52) memadai pada tingkat instruksi | Dilakukan sebagai telaah keputusan respons; bukan jaminan perilaku identik semua model/host |
+| Mode bantuan dan literasi sumber | 6/6 skenario sintetis (31–36) memiliki jalur keputusan yang eksplisit | Telaah ketercukupan instruksi; respons model aktual pada setiap host belum diuji |
+| Perpustakaan referensi lokal | 14 PDF: 13 artikel dan 1 buku; seluruh magic `%PDF-`, jumlah halaman terbaca, ukuran dan SHA-256 cocok inventaris | PDF diabaikan Git; akses gratis tidak otomatis memberi izin redistribusi; satu artikel OA tertolak HTTP 403 saat unduhan otomatis |
+| Tutorial lintas-host | Jalur native/fallback, scope, verifikasi, update, uninstall, keamanan, dan sumber resmi diaudit | Belum merupakan smoke test UI pada seluruh akun, plan, versi, atau rollout host |
+
+Checksum artefak build dicatat pada `dist/v0.3.0/SHA256SUMS.txt` yang dihasilkan
+bersamaan dengan ZIP. Nilai tidak disalin ke dokumen ini agar isi toolkit tidak
+membuat checksum bersifat referensial terhadap dirinya sendiri.
+
+**Belum dibuktikan:** mutu keluaran seluruh model, aktivasi native pada semua host, kepatuhan pada seluruh kebijakan institusi/jurnal, atau kebenaran penelitian pengguna. Skenario 1–30 tetap merupakan suite evaluasi yang belum seluruhnya dijalankan sebagai respons model aktual.
+
 ## Versi 0.2.0 — 30 Oktober 2026
 
 | Pemeriksaan yang dijalankan | Hasil | Batas |
@@ -48,6 +69,6 @@ Uji CLI memakai Node.js 24.22.1. Salinan untuk agen yang berbagi direktori unive
 - Kepatuhan format DOCX/PDF tertentu; paket ini menyediakan pedoman, bukan mesin tata letak.
 - Kemunculan dan peringkat pada direktori skills.sh.
 
-Repositori telah dipublikasikan di [GitHub](https://github.com/azkadani214/indonesian-academic-writing). Pembukaan halaman skill di skills.sh melalui alat penelusuran belum berhasil, sehingga status indeksnya belum dikonfirmasi. Instalasi dari GitHub sudah berhasil tanpa bergantung pada status halaman direktori tersebut.
+Repositori telah dipublikasikan di [GitHub](https://github.com/dharmazkaar/indonesian-academic-writing). Pembukaan halaman skill di skills.sh melalui alat penelusuran belum berhasil, sehingga status indeksnya belum dikonfirmasi. Instalasi dari GitHub sudah berhasil tanpa bergantung pada status halaman direktori tersebut.
 
 Gunakan [skenario perilaku](../tests/scenarios.md) untuk penilaian lanjutan. Pemeriksaan manual isi memastikan ketentuan kampus dapat menggantikan kerangka umum, contoh data diberi label, dan bahan gambar tidak diperlakukan sebagai aturan universal; pemeriksaan manual tersebut bukan pengganti pengujian perilaku model.

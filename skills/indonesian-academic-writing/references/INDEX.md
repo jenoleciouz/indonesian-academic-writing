@@ -95,7 +95,9 @@ Nomor bab/subbab mengikuti daftar isi pengguna, bukan nomor tetap dalam skill.
 | Panduan | Lokasi modul |
 | --- | --- |
 | [Matriks keselarasan](workflows/alignment.md) | `workflows/alignment.md` |
-| [Matriks bukti dan klaim](workflows/evidence-claims.md) | `workflows/evidence-claims.md` |
+| [Memilih Mode Bantuan](workflows/assistance-modes.md) | `workflows/assistance-modes.md` |
+| [Buku Besar Klaim dan Bukti](workflows/evidence-claims.md) | `workflows/evidence-claims.md` |
+| [Kontrak Masukan dan Kesiapan Kerja](workflows/input-readiness.md) | `workflows/input-readiness.md` |
 | [Bekerja pada Cakupan yang Diminta](workflows/scoped-writing.md) | `workflows/scoped-writing.md` |
 | [Membaca Buku dan Sumber Milik Pengguna](workflows/source-reading.md) | `workflows/source-reading.md` |
 | [Merencanakan Tabel, Data, Gambar, dan Referensi](workflows/visual-evidence.md) | `workflows/visual-evidence.md` |
@@ -115,10 +117,18 @@ Nomor bab/subbab mengikuti daftar isi pengguna, bukan nomor tetap dalam skill.
 | [Matriks pustaka](research/literature-matrix.md) | `research/literature-matrix.md` |
 | [Hasil telaah yang berguna](research/literature-output.md) | `research/literature-output.md` |
 | [Kajian Pustaka, Celah Penelitian, dan Landasan Teoretis](research/literature-theory.md) | `research/literature-theory.md` |
-| [Penyesuaian per pendekatan](research/method-approaches.md) | `research/method-approaches.md` |
-| [Batas bantuan agen](research/method-boundaries.md) | `research/method-boundaries.md` |
-| [Unsur yang perlu dijelaskan sesuai desain](research/method-components.md) | `research/method-components.md` |
-| [Keputusan awal](research/method-decisions.md) | `research/method-decisions.md` |
+| [Router Pendekatan dan Desain](research/method-approaches.md) | `research/method-approaches.md` |
+| [Batas Bantuan Agen](research/method-boundaries.md) | `research/method-boundaries.md` |
+| [Kontrak Masukan Umum Metodologi](research/method-components.md) | `research/method-components.md` |
+| [Keputusan Awal Metodologi](research/method-decisions.md) | `research/method-decisions.md` |
+| [Action Research dan Case Study](research/methods/action-research-case-study.md) | `research/methods/action-research-case-study.md` |
+| [Kajian Dokumen dan Artikel Konseptual](research/methods/document-conceptual.md) | `research/methods/document-conceptual.md` |
+| [Proyek Rekayasa, Perancangan, dan Pengembangan](research/methods/engineering-design-development.md) | `research/methods/engineering-design-development.md` |
+| [Mixed Methods](research/methods/mixed-methods.md) | `research/methods/mixed-methods.md` |
+| [Studi Observasional dan Survei](research/methods/observational-survey.md) | `research/methods/observational-survey.md` |
+| [Penelitian Kualitatif](research/methods/qualitative.md) | `research/methods/qualitative.md` |
+| [Eksperimen Kuantitatif](research/methods/quantitative-experiments.md) | `research/methods/quantitative-experiments.md` |
+| [Systematic Review dan Scoping Review](research/methods/systematic-scoping-review.md) | `research/methods/systematic-scoping-review.md` |
 | [Menulis dan Menelaah Metode](research/methods.md) | `research/methods.md` |
 | [Cara menulis analisis secara operasional](research/operational-analysis.md) | `research/operational-analysis.md` |
 | [Masukan minimum](research/planning-inputs.md) | `research/planning-inputs.md` |
@@ -126,6 +136,7 @@ Nomor bab/subbab mengikuti daftar isi pengguna, bukan nomor tetap dalam skill.
 | [Pertanyaan, tujuan, dan manfaat](research/questions-objectives.md) | `research/questions-objectives.md` |
 | [Kerangka berpikir](research/reasoning.md) | `research/reasoning.md` |
 | [Keterbatasan dan rekomendasi](research/recommendations.md) | `research/recommendations.md` |
+| [Registri Standar Metode dan Pelaporan](research/reporting-standards-registry.md) | `research/reporting-standards-registry.md` |
 | [Hasil dan Pembahasan](research/results-discussion.md) | `research/results-discussion.md` |
 | [Menyajikan hasil](research/results-display.md) | `research/results-display.md` |
 | [Pisahkan fungsi isi](research/results-functions.md) | `research/results-functions.md` |
@@ -199,6 +210,7 @@ Nomor bab/subbab mengikuti daftar isi pengguna, bukan nomor tetap dalam skill.
 
 | Panduan | Lokasi modul |
 | --- | --- |
+| [Integritas Akademik dalam Konteks Indonesia](integrity/academic-integrity-indonesia.md) | `integrity/academic-integrity-indonesia.md` |
 | [Penggunaan AI dan tanggung jawab penulis](integrity/ai-use.md) | `integrity/ai-use.md` |
 | [Batas Penggunaan Bahan dan Alat](integrity/source-boundaries.md) | `integrity/source-boundaries.md` |
 
@@ -208,6 +220,7 @@ Nomor bab/subbab mengikuti daftar isi pengguna, bukan nomor tetap dalam skill.
 | --- | --- |
 | [Contoh Penyuntingan dan Penilaian](quality/editing-examples.md) | `quality/editing-examples.md` |
 | [Pemeriksaan Mutu dan Konsistensi Naskah](quality/review.md) | `quality/review.md` |
+| [Jejak Keputusan dan Revisi](quality/revision-trail.md) | `quality/revision-trail.md` |
 
 ## Contoh permintaan
 
@@ -221,5 +234,7 @@ Nomor bab/subbab mengikuti daftar isi pengguna, bukan nomor tetap dalam skill.
 | --- | --- |
 | [Pedoman Tambahan dari Pengguna](sources/additional-guides.md) | `sources/additional-guides.md` |
 | [Asal Bahan, Adaptasi, dan Rujukan](sources/materials-map.md) | `sources/materials-map.md` |
+| [Sumber Pengembangan Modul Metodologi](sources/methodology-sources.md) | `sources/methodology-sources.md` |
 | [Catatan Rujukan Resmi](sources/official-sources.md) | `sources/official-sources.md` |
+| [Landasan Ilmiah Penulisan Akademik Indonesia](sources/scholarly-foundations.md) | `sources/scholarly-foundations.md` |
 | [Asal Bahan Penguatan Penulisan](sources/writing-materials.md) | `sources/writing-materials.md` |

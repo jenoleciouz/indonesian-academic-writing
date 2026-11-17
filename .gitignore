@@ -12,5 +12,6 @@ Thumbs.db
 
 # Bahan pengguna dan hasil ekstraksi hanya untuk telaah lokal.
 /source-materials/
+/referensi-indonesian-writing-style-skill/
 /tmp/pdfs/
 # references/ di dalam paket adalah pedoman hasil olahan dan HARUS ikut Git.

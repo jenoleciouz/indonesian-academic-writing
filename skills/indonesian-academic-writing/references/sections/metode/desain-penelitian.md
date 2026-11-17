@@ -8,21 +8,33 @@ Bagian ini dapat dikerjakan sendiri. Nomor dan tempatnya mengikuti templat pengg
 
 ## Masukan yang diperlukan
 
-Pertanyaan, jenis bukti, konteks, akses data, status rencana/pelaksanaan, dan rujukan metodologis yang sesuai.
+Pertanyaan, jenis inferensi, bidang, konteks, akses data, status
+rencana/pelaksanaan, jalur metode, ketentuan tujuan, dan rujukan metodologis yang sesuai.
 
 Untuk penyuntingan bahasa, teks sasaran biasanya cukup. Untuk menyusun atau menilai isi, gunakan bahan pendukung yang disebut di atas. Jika bahan pokok tidak tersedia, buat kerangka berpenanda atau minta bahan yang menentukan; jangan mengarang isi.
 
 ## Langkah pengerjaan
 
-1. Tentukan orientasi kuantitatif, kualitatif, campuran, kajian teks/konsep, atau perancangan berdasarkan kebutuhan jawaban.
-2. Jelaskan desain beserta alasan pemilihannya, bukan sekadar definisi metode.
-3. Pada desain campuran, jelaskan hubungan urutan dan titik penggabungan; kuesioner ditambah wawancara tidak otomatis cukup.
-4. Pada kajian dokumen, jelaskan strategi pemilihan dan penafsiran; konteks tidak otomatis mewajibkan studi lapangan.
-5. Bedakan rencana dan apa yang sudah dilakukan. Rujukan metode khusus dipilih sesuai bidang, bukan disimpulkan dari judul saja.
+1. Pilih jalur dari [router pendekatan dan desain](../../research/method-approaches.md)
+   berdasarkan kebutuhan jawaban, bukan hanya jenis data.
+2. Isi kontrak masukan umum dan kontrak jalur; jika beberapa jalur dipakai,
+   jelaskan hubungan dan urutannya.
+3. Jelaskan desain beserta alasan, alternatif, dan batas inferensinya, bukan sekadar definisi.
+4. Bedakan pendekatan, desain, pengumpulan, analisis, instrumen, serta perangkat.
+5. Bedakan keputusan **DESAIN/PELAKSANAAN** dari butir **PELAPORAN** dan
+   **PENILAIAN MUTU/BUKTI**.
+6. Bedakan rencana dan apa yang sudah dilakukan. Pilih rujukan sesuai bidang,
+   desain, jenis keluaran, dan versi—bukan dari judul saja.
 
 ## Apa yang harus dipahami pembaca
 
 Desain penelitian merupakan **logika memperoleh jawaban**: bagaimana pertanyaan dihubungkan dengan jenis bukti, pemilihan unit, pengumpulan, dan analisis. Tujuan paragraf desain ialah membuat pembaca memahami alasan pilihan serta batas jawaban yang dapat dihasilkan. Definisi “penelitian kualitatif adalah…” belum cukup jika tidak menjelaskan hubungannya dengan kebutuhan penelitian.
+
+Checklist pelaporan dapat membantu mengingat informasi yang perlu disampaikan,
+tetapi tidak memilih desain dan tidak membuktikan mutu pelaksanaan. Misalnya,
+CONSORT berlaku untuk pelaporan uji acak, STROBE untuk desain observasional
+epidemiologi tertentu, dan PRISMA untuk pelaporan review; ketiganya bukan default
+semua penelitian. Gunakan [registri standar](../../research/reporting-standards-registry.md).
 
 Bedakan pendekatan umum, rancangan studi, teknik pengumpulan, dan teknik analisis. Wawancara adalah salah satu cara memperoleh data; penggunaan wawancara saja belum menjelaskan rancangan keseluruhan. Nama aplikasi menunjukkan alat bantu, bukan alasan mengapa analisis menjawab pertanyaan.
 
@@ -57,5 +69,7 @@ Subbagian pendekatan/desain dan alasan, dengan alternatif hanya jika pengguna me
 ## Rujukan terkait
 
 - [Aturan cakupan pekerjaan](../../workflows/scoped-writing.md): dipakai untuk membatasi perubahan.
+- [Router pendekatan dan desain](../../research/method-approaches.md): memilih kontrak jalur yang sesuai.
+- [Registri standar](../../research/reporting-standards-registry.md): membedakan fungsi dan domain pedoman.
 
 Rujukan terkait tidak harus dibaca seluruhnya. Pilih hanya jika keputusan pada bagian ini memerlukannya.

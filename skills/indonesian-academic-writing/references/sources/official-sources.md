@@ -1,6 +1,6 @@
 # Catatan Rujukan Resmi
 
-Penelusuran penyusunan paket dilakukan pada **29–30 Oktober 2026 (Asia/Jakarta)**. Tautan dan kebijakan dapat berubah. Daftar ini menjelaskan fungsi dan batas sumber, bukan daftar pustaka siap tempel untuk penelitian pengguna. Tidak semua publikasi yang ditemukan dibaca seluruhnya.
+Penelusuran penyusunan paket dilakukan pada **29–30 Oktober dan 17 November 2026 (Asia/Jakarta)**. Tautan dan kebijakan dapat berubah. Daftar ini menjelaskan fungsi dan batas sumber, bukan daftar pustaka siap tempel untuk penelitian pengguna. Tidak semua publikasi yang ditemukan dibaca seluruhnya.
 
 ## Kebahasaan Indonesia
 
@@ -19,6 +19,7 @@ Penelusuran penyusunan paket dilakukan pada **29–30 Oktober 2026 (Asia/Jakarta
 | [Format Pengetikan Disertasi — Doktor FK-KMK UGM](https://s3.fkkmk.ugm.ac.id/format-pengetikan-disertasi/) | Bagian Bahasa menunjukkan contoh aturan program tertentu | Bagian relevan dibaca; pengaturan format tidak dijadikan default nasional |
 | [Penulisan Disertasi — Doktor FK-KMK UGM](https://s3.fkkmk.ugm.ac.id/penulisan-disertasi/) | Contoh ketentuan abstrak terstruktur serta kebutuhan metode khusus | Bagian relevan ditinjau; pengguna tetap perlu memastikan pedoman programnya |
 | [Etika Penelitian dan Publikasi — Perpustakaan dan Arsip UGM](https://lib.ugm.ac.id/etika-penelitian/) | Verifikasi hasil AI, tanggung jawab penulis, dan perhatian terhadap data | Halaman dibaca; kebijakan tugas tetap diperiksa tersendiri |
+| [Permendiknas Nomor 17 Tahun 2010 — JDIH BPK](https://peraturan.bpk.go.id/Details/163898/permendikbud-no17-tahun-2010) | Dasar umum pencegahan dan penanggulangan plagiat di perguruan tinggi | Basis BPK menampilkan status berlaku pada 17 November 2026; penetapan kasus dan prosedur tetap mengikuti otoritas yang berwenang |
 | [Panduan GenAI — katalog JDIH Kemdiktisaintek](https://jdih.kemdiktisaintek.go.id/dokumen/monografi-hukum/c167b51b-53d8-4a6c-93da-5450ae175169) | Jalur penelusuran panduan penggunaan GenAI di perguruan tinggi | Metadata katalog ditemukan; halaman menyatakan lampiran tidak tersedia |
 | [Panduan GenAI — laman resmi Dikti](https://www.dikti.go.id/en/library/book/122191) | Jalur akses bahan panduan untuk pemeriksaan lanjutan | Ditemukan melalui penelusuran; bukan dasar klaim bahwa seluruh buku telah dibaca |
 

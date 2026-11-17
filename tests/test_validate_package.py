@@ -69,6 +69,18 @@ class PackageValidationTests(unittest.TestCase):
         (self.skill / "LICENSE").unlink()
         self.assertTrue(any("Lisensi" in e for e in VALIDATOR.validate(self.root)))
 
+    def test_version_must_match_readme_and_changelog(self):
+        text = self.entry.read_text(encoding="utf-8").replace(
+            "license: MIT", 'license: MIT\nmetadata:\n  version: "1.2.3"')
+        self.entry.write_text(text, encoding="utf-8")
+        errors = VALIDATOR.validate(self.root)
+        self.assertTrue(any("Versi README" in e for e in errors))
+        self.assertTrue(any("Versi CHANGELOG" in e for e in errors))
+
+    def test_binary_file_inside_skill_is_rejected(self):
+        (self.skill / "source.pdf").write_bytes(b"%PDF-test")
+        self.assertTrue(any("nonteks" in e for e in VALIDATOR.validate(self.root)))
+
 
 if __name__ == "__main__":
     unittest.main()

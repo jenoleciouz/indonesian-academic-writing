@@ -32,7 +32,10 @@ def main():
     if any(p.suffix != ".md" and p.name != "LICENSE" for p in payload):
         raise ValueError("Paket skill harus berisi pedoman Markdown dan LICENSE saja.")
     archive(dist / f"{NAME}-v{version}.zip", payload, skill, NAME)
-    files = [ROOT / n for n in ("README.md", "LICENSE", "CHANGELOG.md", ".gitignore", ".gitattributes")]
+    files = [ROOT / n for n in (
+        "README.md", "LICENSE", "CHANGELOG.md", "WEB_CHAT_INSTRUCTIONS.md",
+        ".gitignore", ".gitattributes",
+    )]
     for directory, suffixes in {
         "skills": {".md", ""}, "assets": {".svg"}, "commands": {".json"},
         "docs": {".md"}, "scripts": {".py"}, "tests": {".py", ".md"},

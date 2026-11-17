@@ -32,7 +32,7 @@ Untuk uji terisolasi, jalankan instalasi dari direktori sementara dan berikan pa
 
 ## GitHub dan skills.sh
 
-Tujuan publikasi: `azkadani214/indonesian-academic-writing`.
+Tujuan publikasi: `dharmazkaar/indonesian-academic-writing`.
 
 1. Pastikan berkas yang akan dipublikasikan hanya berkas proyek yang dimaksud. Gambar sumber, data penelitian pengguna, kredensial, dan direktori uji lokal tidak menjadi isi paket publik.
 2. Publikasikan repositori GitHub yang berisi paket, README, logo, dan lisensi.
@@ -43,7 +43,7 @@ Tujuan publikasi: `azkadani214/indonesian-academic-writing`.
 Perintah pengguna setelah publikasi:
 
 ```bash
-npx skills add azkadani214/indonesian-academic-writing --skill indonesian-academic-writing
+npx skills add dharmazkaar/indonesian-academic-writing --skill indonesian-academic-writing
 ```
 
 Menurut [FAQ skills.sh](https://skills.sh/docs/faq), repositori GitHub menjadi sumber skill dan telemetri instalasi membantu penemuannya pada direktori. Tidak diperlukan paket npm milik proyek ini atau perintah `npm publish` untuk membagikan skill melalui sumber GitHub. Pengaturan telemetri mengikuti pilihan pengguna dan [dokumentasi CLI](https://github.com/vercel-labs/skills).
@@ -66,4 +66,4 @@ Setelah tag didorong ke GitHub, buat GitHub Release dari tag itu dan lampirkan a
 - [Referensi perintah Skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/commands.md)
 - [Dokumentasi skills.sh](https://skills.sh/docs)
 
-Dokumentasi teknis diperiksa pada 29–30 Oktober 2026. Baca ulang ketika mengubah cara distribusi.
+Dokumentasi teknis diperiksa kembali pada 17 November 2026. Baca ulang ketika mengubah cara distribusi atau host tujuan.

@@ -1,5 +1,20 @@
 # Riwayat Versi
 
+## 0.3.0 — 17 November 2026
+
+Fokus diperluas menjadi pendampingan menulis berbasis bukti, pemilihan metodologi yang tepat, dan jejak keputusan yang dapat diaudit.
+
+- Tiga mode bantuan: hasil langsung, pendampingan sebagai bawaan tugas kuliah, dan audit terstruktur.
+- Kontrak masukan dan status kesiapan, buku besar klaim–bukti, serta jejak keputusan/revisi untuk pekerjaan bertahap.
+- Delapan jalur metode dikembangkan paralel: eksperimen, observasional/survei, kualitatif, mixed methods, systematic/scoping review, dokumen/konseptual, action research/case study, dan engineering/design-development.
+- Registri membedakan panduan desain/pelaksanaan, pelaporan, dan penilaian mutu/bukti; checklist domain-spesifik tidak dijadikan standar universal.
+- Fondasi ilmiah penulisan Indonesia diperkuat dengan bibliografi anotatif dan telaah kritis atas variasi bahasa, akademik, disiplin, genre, serta jurnal.
+- Tutorial instalasi native dan fallback untuk Codex, ChatGPT desktop/web/mobile, Claude/Claude Code, Gemini, OpenCode, Cursor, GitHub Copilot, Devin Local/Windsurf, Cline, DeepSeek web/app/API, dan web chat generik.
+- Perpustakaan PDF lokal dipisahkan dari paket publik menurut hak akses; GitHub hanya memuat sintesis, metadata, dan tautan legal.
+- Skenario perilaku diperluas untuk menguji mode bantuan, batas klaim, literasi sumber, dan delapan jalur metode.
+
+Dokumentasi dukungan platform dan sumber diperiksa pada 20 November 2026. Kemampuan host, kebijakan penerbit, serta standar pelaporan dapat berubah; versi tujuan tetap perlu diperiksa.
+
 ## 0.2.0 — 30 Oktober 2026
 
 Fokus diperkuat pada penulisan dan penyuntingan isi akademik Indonesia, dari kalimat dan paragraf hingga argumen dan naskah utuh.
